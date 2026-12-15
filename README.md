@@ -1,6 +1,6 @@
 # Session-Based Recommendation with a GRU
 
-A Deep Learning coursework project exploring next-item prediction from retail browsing sessions. A GRU recommender is implemented in Keras, trained with a custom loop and evaluated using ranking metrics.
+Completed as part of the **Deep Learning coursework for an MSc in Statistics**, this project exploring next-item prediction from retail browsing sessions. A GRU recommender is implemented in Keras, trained with a custom loop and evaluated using ranking metrics.
 
 ## Coursework context
 
